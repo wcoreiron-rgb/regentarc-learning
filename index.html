@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Regent Arc Learning Center</title>
+  <meta name="description" content="Professional product learning center for Regent Arc and the Strix endpoint agent.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="topbar" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Regent Arc Learning Center home">
+        <span class="brand-mark">RA</span>
+        <span>
+          <strong>Regent Arc</strong>
+          <small>Learning Center</small>
+        </span>
+      </a>
+      <div class="nav-actions">
+        <a href="#quick-start">Quick Start</a>
+        <a href="#dashboards">Dashboards</a>
+        <a href="#strix-agent">Strix Agent</a>
+        <a class="button button-light" href="#troubleshooting">Troubleshooting</a>
+      </div>
+    </nav>
+
+    <section class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">AI Security Operations Guide</p>
+        <h1>Understand, monitor, and control enterprise AI usage with Regent Arc.</h1>
+        <p class="lead">This learning center explains the Regent Arc portal, Strix endpoint agent, policy workflows, AI analytics, fleet management, compliance reporting, and operational troubleshooting.</p>
+        <div class="hero-actions">
+          <a class="button" href="#quick-start">Start learning</a>
+          <a class="button button-secondary" href="#feature-map">View feature map</a>
+        </div>
+      </div>
+      <aside class="hero-panel" aria-label="Platform summary">
+        <div class="panel-stat"><span>Endpoint</span><strong>Strix Agent</strong></div>
+        <div class="panel-stat"><span>Control Plane</span><strong>Regent Arc Portal</strong></div>
+        <div class="panel-stat"><span>Core Workflows</span><strong>Detect · Mask · Block · Audit</strong></div>
+        <div class="panel-stat"><span>Audience</span><strong>Security, IT, Compliance</strong></div>
+      </aside>
+    </section>
+  </header>
+
+  <main class="layout">
+    <aside class="toc" aria-label="Page contents">
+      <a href="#quick-start">Quick Start</a>
+      <a href="#feature-map">Feature Map</a>
+      <a href="#dashboards">Dashboards</a>
+      <a href="#strix-agent">Strix Agent</a>
+      <a href="#policy-engine">Policies</a>
+      <a href="#strix-chat">Strix Chat</a>
+      <a href="#compliance">Compliance</a>
+      <a href="#admin">Admin</a>
+      <a href="#troubleshooting">Troubleshooting</a>
+      <a href="#glossary">Glossary</a>
+    </aside>
+
+    <article class="content">
+      <section class="section" id="quick-start">
+        <p class="eyebrow">Quick Start</p>
+        <h2>Recommended first 30 minutes</h2>
+        <div class="steps">
+          <div><span>1</span><strong>Confirm tenant context</strong><p>Use the tenant selector and URL slug to verify you are working in the correct organization boundary before reviewing data or changing settings.</p></div>
+          <div><span>2</span><strong>Install Strix</strong><p>Generate a tenant-scoped installer from Strix Fleet, install it on a test endpoint, and confirm the endpoint appears online.</p></div>
+          <div><span>3</span><strong>Review alerts</strong><p>Open Security Alerts to inspect severity, AI tool, policy action, status, and the evidence needed for investigation.</p></div>
+          <div><span>4</span><strong>Tune policies</strong><p>Use Policies and Policy Builder to align allow, monitor, mask, warn, and block behavior with your risk tolerance.</p></div>
+          <div><span>5</span><strong>Use Strix Chat</strong><p>Ask operational questions such as which policies are most active, which devices need attention, and where AI usage is increasing.</p></div>
+        </div>
+      </section>
+
+      <section class="section" id="feature-map">
+        <p class="eyebrow">Platform Map</p>
+        <h2>How Regent Arc fits together</h2>
+        <div class="architecture">
+          <div class="node">Users and endpoints</div>
+          <div class="arrow">→</div>
+          <div class="node">Strix agent monitoring</div>
+          <div class="arrow">→</div>
+          <div class="node">Detection and policy engine</div>
+          <div class="arrow">→</div>
+          <div class="node">Mask, block, monitor, audit</div>
+          <div class="arrow">→</div>
+          <div class="node">Regent Arc portal</div>
+        </div>
+        <div class="card-grid three">
+          <div class="card"><h3>Visibility</h3><p>See AI tools, endpoint activity, policy triggers, alert trends, and device posture from one tenant-scoped portal.</p></div>
+          <div class="card"><h3>Control</h3><p>Apply policy actions that monitor, mask, warn, or block risky activity before sensitive data exposure escalates.</p></div>
+          <div class="card"><h3>Accountability</h3><p>Keep administrator actions, policy outcomes, and security investigations auditable without exposing sensitive payloads.</p></div>
+        </div>
+      </section>
+
+      <section class="section" id="dashboards">
+        <p class="eyebrow">Dashboards</p>
+        <h2>Portal pages and what each one is for</h2>
+        <div class="feature-list">
+          <div class="feature"><h3>Executive Dashboard</h3><p>High-level posture for incidents, AI interactions, blocked activity, endpoint coverage, compliance score, and detection layer distribution.</p><a href="#dashboard-guide">Read the guide</a></div>
+          <div class="feature"><h3>Security Alerts</h3><p>Investigation queue for alerts with filters for severity, AI tool, action taken, and status. Use it to triage, assign, and close findings.</p><a href="#alerts-guide">Read the guide</a></div>
+          <div class="feature"><h3>AI Tools</h3><p>Inventory of AI security engines, observed tools, detection origins, detection methods, policy activity, and action distribution.</p><a href="#ai-tools-guide">Read the guide</a></div>
+          <div class="feature"><h3>AI Analytics</h3><p>Trend view for AI request volume, violations, top users, top policies, severity distribution, and action outcomes across time windows.</p><a href="#ai-analytics-guide">Read the guide</a></div>
+          <div class="feature"><h3>Strix Fleet</h3><p>Endpoint fleet health, installer generation, agent version visibility, update status, and remote control actions.</p><a href="#fleet-guide">Read the guide</a></div>
+          <div class="feature"><h3>Reports and Insights</h3><p>Executive, compliance, and tuning reports for communicating risk posture and program progress to stakeholders.</p><a href="#reports-guide">Read the guide</a></div>
+        </div>
+      </section>
+
+      <section class="section detail" id="dashboard-guide">
+        <h2>Executive Dashboard</h2>
+        <p>The Dashboard is the landing page for tenant-level security posture. It summarizes current incidents, AI interactions, blocked requests, endpoints, policy state, compliance score, and detection coverage.</p>
+        <div class="callout"><strong>Use this page when:</strong> you need a fast posture readout before drilling into alerts, policies, or fleet health.</div>
+        <ul>
+          <li><strong>Security status:</strong> summarizes the current tenant posture.</li>
+          <li><strong>Compliance score:</strong> highlights whether controls are operating as expected.</li>
+          <li><strong>Detection layers:</strong> shows whether events are coming from browser, proxy, application, or endpoint paths.</li>
+          <li><strong>Actions to take:</strong> investigate spikes, review blocked activity, and confirm endpoint coverage.</li>
+        </ul>
+      </section>
+
+      <section class="section detail" id="alerts-guide">
+        <h2>Security Alerts</h2>
+        <p>Security Alerts is the operational queue for detection events. Analysts use it to filter alerts, inspect action outcomes, and move issues through review.</p>
+        <ul>
+          <li><strong>Severity:</strong> prioritize critical and high findings first.</li>
+          <li><strong>AI tool:</strong> identify which external or desktop AI surfaces are involved.</li>
+          <li><strong>Action taken:</strong> distinguish monitored, masked, warned, and blocked activity.</li>
+          <li><strong>Status:</strong> track open, reviewed, and resolved work.</li>
+        </ul>
+      </section>
+
+      <section class="section detail" id="ai-tools-guide">
+        <h2>AI Tools</h2>
+        <p>AI Tools explains what Regent Arc is observing and how detections are produced. It separates origin from method so teams can understand where enforcement is happening and why.</p>
+        <ul>
+          <li><strong>Origin:</strong> browser, proxy, application, or endpoint agent.</li>
+          <li><strong>Method:</strong> regex, semantic, LLM, or hybrid detection.</li>
+          <li><strong>Policy activity:</strong> most triggered policies and action mix.</li>
+          <li><strong>Engine health:</strong> confirms security engines are contributing expected telemetry.</li>
+        </ul>
+      </section>
+
+      <section class="section detail" id="ai-analytics-guide">
+        <h2>AI Analytics</h2>
+        <p>AI Analytics is the trend and measurement layer. Use the 24 hour, 7 day, 30 day, and 90 day windows to identify growth, outliers, policy pressure, and recurring risk patterns.</p>
+        <ul>
+          <li><strong>Total requests:</strong> measures AI usage volume.</li>
+          <li><strong>Violations:</strong> shows activity that matched sensitive or risky criteria.</li>
+          <li><strong>Top users and policies:</strong> identifies where coaching, tuning, or enforcement changes may be needed.</li>
+          <li><strong>Severity and actions:</strong> shows whether controls are monitoring, masking, warning, or blocking.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="strix-agent">
+        <p class="eyebrow">Endpoint Protection</p>
+        <h2>Strix Agent</h2>
+        <p>Strix is the endpoint component that supports AI security monitoring, local detection, proxy-aware visibility, browser and clipboard monitoring, local dashboard access, and policy enforcement workflows.</p>
+        <div class="card-grid two">
+          <div class="card"><h3>Install</h3><p>Generate a tenant-scoped installer from Strix Fleet. macOS pilots use a signed and notarized package. Windows pilots use the packaged Windows installer bundle.</p></div>
+          <div class="card"><h3>Verify</h3><p>After installation, confirm local dashboard availability, agent version, fleet online status, proxy status, and recent heartbeat time.</p></div>
+          <div class="card"><h3>Update</h3><p>Agent updates should preserve enrollment and avoid requiring a fresh install unless system-level components change.</p></div>
+          <div class="card"><h3>Troubleshoot</h3><p>If the app opens but telemetry is offline, check local service health, proxy status, bootstrap path, and fleet heartbeat.</p></div>
+        </div>
+      </section>
+
+      <section class="section detail" id="fleet-guide">
+        <h2>Strix Fleet</h2>
+        <p>Strix Fleet manages endpoint visibility and lifecycle operations. It includes installer generation, tenant-scoped package URLs, current agent version, health status, update status, and remote actions.</p>
+        <ul>
+          <li><strong>Healthy:</strong> endpoint is reporting and expected services are active.</li>
+          <li><strong>Warning:</strong> endpoint is reachable but one or more subsystems need review.</li>
+          <li><strong>Offline:</strong> endpoint has not checked in within the expected window.</li>
+          <li><strong>Remote actions:</strong> restart LLM, restart agent, reconnect, repair baseline, or stop agent when authorized.</li>
+        </ul>
+      </section>
+
+      <section class="section" id="policy-engine">
+        <p class="eyebrow">Policy Operations</p>
+        <h2>Policies and Policy Builder</h2>
+        <p>Policies define what Regent Arc detects and what action is taken. Policy Builder supports basic policy metadata, severity, risk score, detection method, detection scope, and optional LLM or Presidio-assisted classification settings.</p>
+        <div class="matrix">
+          <div><strong>Allow</strong><span>Permit activity with no enforcement action.</span></div>
+          <div><strong>Monitor</strong><span>Record activity for visibility and review.</span></div>
+          <div><strong>Mask</strong><span>Redact sensitive content before downstream exposure.</span></div>
+          <div><strong>Warn</strong><span>Notify the user before risky behavior continues.</span></div>
+          <div><strong>Block</strong><span>Prevent the action and create a high-signal event.</span></div>
+        </div>
+        <div class="callout warning"><strong>Operational rule:</strong> policy changes are security-sensitive. Validate expected matches, false positives, false negatives, action priority, audit logging, and tenant scope before rollout.</div>
+      </section>
+
+      <section class="section" id="strix-chat">
+        <p class="eyebrow">Assistant</p>
+        <h2>Strix Chat</h2>
+        <p>Strix Chat provides a security assistant interface over tenant-scoped Regent Arc data. It can answer operational questions using deterministic data queries and optional LLM-generated insight summaries.</p>
+        <div class="card-grid three">
+          <div class="card"><h3>Quick Analysis</h3><p>Top risks, policy effectiveness, compliance status, and AI tool usage.</p></div>
+          <div class="card"><h3>Detection Intelligence</h3><p>Origin, methods, desktop app visibility, and alert correlation.</p></div>
+          <div class="card"><h3>User and Device Analysis</h3><p>Top violators, risk patterns, device health, and anomalous behavior.</p></div>
+          <div class="card"><h3>AI Tools and Policies</h3><p>Tool violations, policy actions, attack attempts, and engine stats.</p></div>
+          <div class="card"><h3>Investigations</h3><p>SSN incidents, financial leaks, peak hours, and daily trends.</p></div>
+          <div class="card"><h3>Reports and Insights</h3><p>Executive summaries, false positives, audit reports, and forecasts.</p></div>
+        </div>
+      </section>
+
+      <section class="section" id="compliance">
+        <p class="eyebrow">Governance</p>
+        <h2>Compliance and Reports</h2>
+        <p>Compliance pages translate security controls into a leadership and audit-friendly view. Reports help explain posture, gaps, false positives, and progress over time.</p>
+        <div class="feature-list compact">
+          <div class="feature"><h3>Compliance Scores</h3><p>Security score, profile selection, standard cards, gap analysis, and policy maturity indicators.</p></div>
+          <div class="feature"><h3>Executive Reports</h3><p>Risk posture summaries intended for leadership review.</p></div>
+          <div class="feature"><h3>Compliance Reports</h3><p>Framework-oriented summaries for audit and governance stakeholders.</p></div>
+          <div class="feature"><h3>Tuning Reports</h3><p>False-positive and policy refinement insights for operational quality.</p></div>
+        </div>
+      </section>
+
+      <section class="section" id="admin">
+        <p class="eyebrow">Administration</p>
+        <h2>Admin and tenant operations</h2>
+        <div class="card-grid two">
+          <div class="card"><h3>Users</h3><p>Create and manage users, roles, and access within the active tenant context.</p></div>
+          <div class="card"><h3>Tenants</h3><p>Super-admin tenant management for onboarding, configuration, and lifecycle operations.</p></div>
+          <div class="card"><h3>Security Policy</h3><p>MFA, password rules, session timeout, lockout settings, emergency controls, and user security status.</p></div>
+          <div class="card"><h3>System Operations</h3><p>Logs, settings, backup and pricing, health pages, and operational status checks.</p></div>
+        </div>
+      </section>
+
+      <section class="section" id="troubleshooting">
+        <p class="eyebrow">Troubleshooting</p>
+        <h2>Common operational checks</h2>
+        <div class="trouble-list">
+          <details open><summary>Strix Chat shows data but says LLM insights are unavailable</summary><p>The deterministic data query path is working, but the configured LLM backend is unavailable, slow, missing the model, or timing out. Check backend health, model availability, timeout, and portal logs.</p></details>
+          <details><summary>Agent installed but fleet shows offline</summary><p>Confirm the local agent service is running, the local dashboard opens, the endpoint can reach the portal, tenant enrollment is present, and the heartbeat endpoint is not blocked.</p></details>
+          <details><summary>macOS installer warning appears</summary><p>Use signed and notarized Developer ID packages. Confirm signature, notarization status, and stapling before publishing the installer.</p></details>
+          <details><summary>Proxy status shows issue</summary><p>Check local proxy listener, certificate trust, bypass rules for apps that reject interception, and whether the endpoint is enforcing the intended profile.</p></details>
+          <details><summary>Windows command prompt flashes</summary><p>Package the agent as a background service or windowless launcher so console windows do not appear during runtime health checks.</p></details>
+        </div>
+      </section>
+
+      <section class="section" id="glossary">
+        <p class="eyebrow">Glossary</p>
+        <h2>Key terms</h2>
+        <div class="glossary">
+          <div><strong>Tenant</strong><span>An isolated customer or organization workspace.</span></div>
+          <div><strong>Policy</strong><span>A rule that defines sensitive or risky activity and the enforcement response.</span></div>
+          <div><strong>Detection Origin</strong><span>Where the signal came from, such as browser, proxy, application, or endpoint agent.</span></div>
+          <div><strong>Detection Method</strong><span>How the match was produced, such as regex, semantic, LLM, or hybrid detection.</span></div>
+          <div><strong>Mask</strong><span>Replace sensitive content with safe placeholders before exposure.</span></div>
+          <div><strong>Block</strong><span>Stop the action and record an enforceable security event.</span></div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <p>Regent Arc Learning Center. Public-safe documentation only. Do not publish secrets, customer data, raw prompts, uploaded files, tenant identifiers, or AI telemetry.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

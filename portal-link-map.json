@@ -1,0 +1,25 @@
+{
+  "baseUrl": "https://wcoreiron-rgb.github.io/regentarc-learning/",
+  "links": {
+    "dashboard": "#dashboard-guide",
+    "alerts": "#alerts-guide",
+    "ai_tools": "#ai-tools-guide",
+    "ai_analytics": "#ai-analytics-guide",
+    "strix_chat": "#strix-chat",
+    "strix_fleet": "#fleet-guide",
+    "policies": "#policy-engine",
+    "policy_builder": "#policy-engine",
+    "security_policy": "#admin",
+    "compliance": "#compliance",
+    "reports": "#compliance",
+    "users": "#admin",
+    "tenants": "#admin",
+    "system_health": "#admin",
+    "troubleshooting": "#troubleshooting"
+  },
+  "notes": [
+    "Public-safe documentation only.",
+    "Do not include secrets, customer data, tenant identifiers, raw prompts, uploaded files, or AI telemetry.",
+    "Update baseUrl if the GitHub Pages URL changes."
+  ]
+}
